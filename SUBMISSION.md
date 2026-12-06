@@ -2,7 +2,7 @@ Submission Header: Problem 3 - Adversarial Market-Making Agent
 Candidate Name: A.KRANTHI KUMAR
 Institution & Roll Identifier: [Vellore Institute of Technology-AP | 23BCE8554]
 GitHub Repository Link: https://github.com/KRANTHIAKURATHI/yubi-problem-3-23BCE8554
-Target Commit Hash: cfe2313d5fd260dd96e6189462340289e2ada88e
+Target Commit Hash: d175032e6dc8cbbad0b869b8dfdcf2ad4f14df33
 
 ## 1. Problem Definition
 Build a deterministic, testable market maker that earns spread while reducing inventory risk and susceptibility to informed flow. The simulator covers normal, high-volatility, toxic-flow, and liquidity-drought regimes; its results are controlled experiments, not live-market claims.
