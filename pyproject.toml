@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools==75.6.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yubi-challenge-market-making"
+version = "0.1.0"
+description = "Deterministic adversarial market-making simulator and risk-guarded agent"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "numpy==2.1.3",
+    "pytest==8.3.4",
+    "iniconfig==2.3.1",
+    "packaging==26.4",
+    "pluggy==1.7.0",
+]
+
+[tool.setuptools]
+packages = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
